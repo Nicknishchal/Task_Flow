@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+    <!-- Navigation Bar -->
+    <header class="dashboard-header">
+        <div class="logo">
+            <div class="logo-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                </svg>
+            </div>
+            <span>TaskFlow Pro</span>
+        </div>
+        <div class="user-info">
+            <div class="user-avatar" id="user-avatar" style="width: 32px; height: 32px; background: var(--primary-light); color: var(--primary); border-radius: var(--radius-full); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.8rem;">
+                U
+            </div>
+            <span id="user-display">Welcome, User</span>
+            <button class="btn btn-outline btn-sm" id="logout-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>
+                Logout
+            </button>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="task-section">
+            <div class="section-header">
+                <h1>Dashboard</h1>
+                <p class="subtitle">Streamline your workflow and stay productive.</p>
+            </div>
+
+            <!-- Add Task Form -->
+            <form id="add-task-form" class="add-task-card">
+                <div style="display: flex; align-items: center; flex: 1; gap: 0.75rem;">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--text-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                    <input type="text" id="task-input" placeholder="What's on your mind today?" required>
+                </div>
+                <button type="submit" class="btn btn-primary">
+                    Create Task
+                </button>
+            </form>
+
+            <div id="dashboard-message"></div>
+
+    <!-- Task List Container -->
+            <div class="task-container-wrapper">
+                <div id="task-list" class="task-list">
+                    <!-- Tasks will be injected here by JS -->
+                </div>
+                
+                <div class="loading-state" id="tasks-loader" style="text-align: center; padding: 3rem; display: none;">
+                    <div class="loader" style="display: inline-block; width: 32px; height: 32px;"></div>
+                    <p style="margin-top: 1rem; color: var(--text-muted); font-weight: 500;">Syncing your workspace...</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- App Modals -->
+    <div id="modal-overlay" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modal-title">Confirm Action</h2>
+            </div>
+            <div class="modal-body">
+                <p id="modal-message">Are you sure you want to proceed?</p>
+                <div id="modal-input-container" style="display: none; margin-top: 1rem;">
+                    <input type="text" id="modal-input" placeholder="Enter value..." style="width: 100%;">
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button id="modal-cancel" class="btn btn-outline">Cancel</button>
+                <button id="modal-confirm" class="btn btn-primary">Confirm</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notifications -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
