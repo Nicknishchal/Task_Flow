@@ -1,18 +1,10 @@
-<<<<<<< HEAD
-# 🚀 Full-Stack Task Management System
-=======
 # Full-Stack Task Management System
->>>>>>> f372bb1ba3e02c8fb7b85747b408b9aa713190b3
 
 A production-ready Task Management application featuring a secure FastAPI backend and a modern Vanilla JavaScript frontend. Developed as part of a **Backend Developer Internship Assignment**, this project demonstrates clean architecture, scalable API design, and robust security practices.
 
 ---
 
-<<<<<<< HEAD
-## 🎯 Project Overview
-=======
 ## Project Overview
->>>>>>> f372bb1ba3e02c8fb7b85747b408b9aa713190b3
 
 This project is designed to handle user-specific task lifecycles with a focus on security and data integrity. It provides a seamless experience for users to manage their daily tasks while offering an administrative layer for system-wide visibility.
 
@@ -24,7 +16,7 @@ This project is designed to handle user-specific task lifecycles with a focus on
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 ### **Backend**
 - **Framework:** FastAPI (High performance Python framework)
@@ -89,11 +81,7 @@ root/
 
 ---
 
-<<<<<<< HEAD
-## ⚙️ Setup Instructions
-=======
 ## Setup Instructions
->>>>>>> f372bb1ba3e02c8fb7b85747b408b9aa713190b3
 
 ### 1. Clone the Repository
 ```bash
@@ -131,7 +119,7 @@ cd <project-folder>
 ### 3. Frontend Configuration
 1. **Navigate to frontend:**
    ```bash
-   cd ../Frontend
+   cd "Frontend"
    ```
 2. **Launch Application:**
    - Simply open `index.html` in your browser.
@@ -139,7 +127,7 @@ cd <project-folder>
 
 ---
 
-## 🔗 API Reference
+## API Reference
 
 ### **Authentication**
 | Endpoint | Method | Description |
@@ -162,11 +150,7 @@ Once the backend is running, access the interactive docs:
 
 ---
 
-<<<<<<< HEAD
-## 🔒 Security Practices
-=======
 ## Security Practices
->>>>>>> f372bb1ba3e02c8fb7b85747b408b9aa713190b3
 - **Password Hashing:** Utilizing `passlib` with `bcrypt` to ensure user passwords are never stored in plain text.
 - **JWT Authorization:** Stateless session management with tokens passed via `Authorization` headers.
 - **Input Sanitization:** Using Pydantic to strictly validate incoming request bodies.
@@ -174,11 +158,7 @@ Once the backend is running, access the interactive docs:
 
 ---
 
-<<<<<<< HEAD
-## 📈 Scalability & Future-Proofing
-=======
 ## Scalability & Future-Proofing
->>>>>>> f372bb1ba3e02c8fb7b85747b408b9aa713190b3
 - **Modular Design:** Backend routes and logic are separated into modules, allowing for easy feature expansion.
 - **Stateless Architecture:** JWT allows the backend to scale horizontally across multiple instances without shared session state.
 - **NoSQL Flexibility:** MongoDB/Beanie allows for schema evolution without complex migrations.
@@ -186,20 +166,12 @@ Once the backend is running, access the interactive docs:
 
 ---
 
-<<<<<<< HEAD
-## 👨‍💻 Author
-=======
 ## Author
->>>>>>> f372bb1ba3e02c8fb7b85747b408b9aa713190b3
 **Developed as part of the Backend Developer Internship Assignment.**
 
 This project serves as a showcase of core backend engineering principles including secure data handling, clean API design, and full-stack integration.
 
 ---
 
-<<<<<<< HEAD
-### ⭐ Final Note
-=======
 ### Final Note
->>>>>>> f372bb1ba3e02c8fb7b85747b408b9aa713190b3
 Thank you for reviewing my project! I am committed to writing clean, maintainable, and efficient code. If you have any questions or feedback, feel free to reach out.
